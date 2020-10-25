@@ -53,3 +53,8 @@ stderr_logfile=/home/work/log/nutcracker.stats.log
 2020-10-25 22:55:27,443 INFO success: nutcracker_stats entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
 2020-10-25 22:55:28,445 INFO success: nutcracker entered RUNNING state, process has stayed up for > than 2 seconds (startsecs)
 ```
+> 操作
+```
+supervisorctl -c /home/work/conf/supervisord.conf status
+supervisorctl -c /home/work/conf/supervisord.conf start nutcracker
+```
