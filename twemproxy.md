@@ -55,6 +55,10 @@ stderr_logfile=/home/work/log/nutcracker.stats.log
 ```
 > 操作
 ```
+# 启动 supervisor
+supervisord -c /home/work/conf/supervisord.conf
+
+# 查询状态，以及操作需要守护的进程
 supervisorctl -c /home/work/conf/supervisord.conf status
 supervisorctl -c /home/work/conf/supervisord.conf start nutcracker
 ```
