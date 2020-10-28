@@ -1,4 +1,26 @@
 # twemcache
+> 配置
+```
+[supervisord]
+logfile=/home/work/log/supervisord.log
+pidfile=/home/work/supervisord.pid
+
+[inet_http_server]
+port=:2701
+
+[supervisorctl]
+serverurl=http://localhost:2701
+
+[rpcinterface:supervisor]
+supervisor.rpcinterface_factory = supervisor.rpcinterface:make_main_rpcinterface
+
+[program:twemcache]
+priority=500
+startsecs=2
+autostart=true
+autorestart=true
+command=/home/work/bin/twemcache -v 1 -p 2700 -o /home/work/log/twemcache.log -t 4 -m 850 -w -1 --klog-file /home/work/log/klog.log -y 1000000 -M 4
+```
 > agent stop
 ```
 INFO: [2020-10-28 20:29:42] [logid:4001950620] [hook:stop] Check environment variables
@@ -6,7 +28,7 @@ INFO: [2020-10-28 20:29:42] [logid:4001950620] [hook:stop] Stop supervisord
 INFO: [2020-10-28 20:30:52] [logid:4009022930] [hook:start] Check environment variables
 INFO: [2020-10-28 20:30:52] [logid:4009022930] [hook:start] Start supervisord
 ```
-# supervisor
+> supervisor
 ```
 # 启动
 2018-03-30 13:02:36,287 INFO RPC interface 'supervisor' initialized
