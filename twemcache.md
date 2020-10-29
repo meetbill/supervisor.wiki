@@ -50,7 +50,7 @@ INFO: [2020-10-28 20:30:52] [logid:4009022930] [hook:start] Start supervisord
 2020-10-28 20:30:54,163 INFO spawned: 'twemcache' with pid 158931
 2020-10-28 20:30:56,166 INFO success: twemcache entered RUNNING state, process has stayed up for > than 2 seconds (startsecs)
 ```
-> 进行 kill
+> 手动 kill 守护的进程
 ```
 # kill -15
 2020-10-29 23:09:08,288 INFO exited: twemcache (terminated by SIGTERM; not expected)
