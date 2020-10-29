@@ -50,3 +50,18 @@ INFO: [2020-10-28 20:30:52] [logid:4009022930] [hook:start] Start supervisord
 2020-10-28 20:30:54,163 INFO spawned: 'twemcache' with pid 158931
 2020-10-28 20:30:56,166 INFO success: twemcache entered RUNNING state, process has stayed up for > than 2 seconds (startsecs)
 ```
+> 进行 kill
+```
+# kill -15
+2020-10-29 23:09:08,288 INFO exited: twemcache (terminated by SIGTERM; not expected)
+2020-10-29 23:09:09,290 INFO spawned: 'twemcache' with pid 164547
+2020-10-29 23:09:11,292 INFO success: twemcache entered RUNNING state, process has stayed up for > than 2 seconds (startsecs)
+# kill -9
+2020-10-29 23:09:52,366 INFO exited: twemcache (terminated by SIGKILL; not expected)
+2020-10-29 23:09:53,369 INFO spawned: 'twemcache' with pid 164625
+2020-10-29 23:09:55,371 INFO success: twemcache entered RUNNING state, process has stayed up for > than 2 seconds (startsecs)
+# kill
+2020-10-29 23:10:27,016 INFO exited: twemcache (terminated by SIGTERM; not expected)
+2020-10-29 23:10:28,018 INFO spawned: 'twemcache' with pid 164703
+2020-10-29 23:10:30,020 INFO success: twemcache entered RUNNING state, process has stayed up for > than 2 seconds (startsecs)
+```
